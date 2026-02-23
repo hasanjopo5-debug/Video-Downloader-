@@ -1,0 +1,56 @@
+*******************************************************************************
+                     VIDEO DOWNLOADER - INSTALLATION GUIDE
+*******************************************************************************
+
+FOLLOW THESE 3 STEPS TO START DOWNLOADING VIDEOS:
+
+STEP 1: INSTALL NODE.JS (The Engine)
+------------------------------------
+1. Go to: https://nodejs.org/
+2. Click on the "LTS" button (Recommended for most users).
+3. Download and install it. Click "Next" on everything.
+4. IMPORTANT: Restart your computer after installing.
+
+STEP 2: INSTALL YT-DLP (The Video Grabber)
+------------------------------------------
+1. Open your "Command Prompt" (Search for "cmd" in Windows search).
+2. Type this exact command and press Enter:
+   
+   pip install yt-dlp
+
+   (If it says 'pip' is not recognized, try this instead):
+   python -m pip install yt-dlp
+
+3. Verify it works by typing:
+   yt-dlp --version
+   (If you see a date like 2024.11.04, it's working!)
+
+STEP 3: RUN THE APP
+-------------------
+1. Go to this project folder.
+2. Double-click the file named "RUN_ME.bat" (or "setup.sh" on Mac).
+3. Wait for the window to say "VITE v7.2.4 ready".
+4. Open your browser and go to: http://localhost:5173
+
+THAT'S IT! YOU ARE READY TO DOWNLOAD.
+
+-------------------------------------------------------------------------------
+HOW TO DOWNLOAD ANY VIDEO:
+-------------------------------------------------------------------------------
+1. Paste the link (YouTube, Instagram, Pornhub, etc.) into the box.
+2. Click "Fetch Info" to see the title.
+3. Choose "High" quality.
+4. Click "Download Video".
+5. When finished, a "Save" button will appear. Click it to save to your device.
+   (Files also go to your "Downloads/VideoDownloader" folder automatically!)
+
+-------------------------------------------------------------------------------
+TROUBLESHOOTING:
+-------------------------------------------------------------------------------
+- If the app says "Backend Offline": 
+  Make sure you ran "RUN_ME.bat" and didn't close the black window.
+- If it says "yt-dlp not found": 
+  Go back to Step 2. You must install yt-dlp for the downloads to work.
+- If a specific video fails: 
+  The video might be private or deleted. Try another one!
+*******************************************************************************
